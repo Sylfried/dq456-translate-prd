@@ -1,5 +1,7 @@
 # Dragon Quest IV, V and VI (Android): French patch
 
+> **This project is now part of [DQ HUB](https://github.com/Sylfried/dq-hub-prd)**, where it goes on. This repository stays at its last version.
+
 `DQ456_Tool.exe` is a Windows tool that translates the Android (Google Play) versions of Dragon Quest IV, V and VI into French.
 
 It reads the official French text from the European DS ROM of each game. Texts that only exist in the mobile versions are translated by the patch. The patched game is then installed on the phone over USB.
